@@ -12,4 +12,4 @@ authors:
     given-names: Savitri
 repository-code: "https://github.com/Sidbad12/LLM8"
 license: MIT
-# doi: add the Zenodo DOI after the release is made
+doi: 10.5281/zenodo.25368526
