@@ -1,5 +1,7 @@
 # LLM8
 
+![Graphical abstract: an 8B teacher distilled into a 0.8B student that answers biomedical questions offline on a phone](docs/graphical_abstract.png)
+
 Code, notebooks and result files for the MethodsX article *A lightweight edge-deployable language
 model for offline biomedical question answering in resource-constrained settings*
 (Parth Aeron, Siddharth Badjate, Alka Barhatte, Savitri Jadhav; manuscript MEX-D-26-02684).
@@ -13,7 +15,7 @@ and run on a Samsung Galaxy A35 with llama.cpp, with no network. Answers are rea
 probabilities of the three tokens ` yes`, ` no` and ` maybe`, not from generated text.
 
 - **Earlier prototype (Flask / Jetson Nano demo):** [Sidbad12/LLM8-NANOAi](https://github.com/Sidbad12/LLM8-NANOAi). It is a separate, older project and not the code behind the results here.
-- **Archive (DOI):** `TODO: Zenodo DOI` · **Weights and GGUF files:** `TODO: Hugging Face or Zenodo link`
+- **Archive (DOI):** [10.5281/zenodo.25368526](https://doi.org/10.5281/zenodo.25368526) · **Weights and GGUF files:** [Hugging Face](https://huggingface.co/SIDBAD/llm8-medical-qa-gguf)
 - **Not a medical device.** Research code. Not validated for clinical use.
 
 ## Layout
