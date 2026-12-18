@@ -1,0 +1,546 @@
+nohup: ignoring input
+label token ids: {'yes': 9542, 'no': 874, 'maybe': 6970}
+server: total_slots=1 n_ctx=1280
+building 500 prompts ...
+{
+ "model": "SM-A356E",
+ "manufacturer": "samsung",
+ "soc": "s5e8835",
+ "android": "17",
+ "cpu_cores": 8,
+ "mem_total": "MemTotal:        7613760 kB",
+ "kernel": "5.15.197-android13-3-34492332",
+ "llama_cpp": "version: 1.1.1-dev (build 13254, commit 5e2a182d8)\nbuilt with Clang 21.1.8 for Android aarch64",
+ "model_file": "qwen35_08b_probe-Q8_0.gguf",
+ "quant": "qwen_Q8_0",
+ "model_size_mib": 774.2
+}
+idle sampling 60s (model loaded) ...
+resume: 271 items already done in phone_results_v3/live_qwen_Q8_0.jsonl, running the other 229
+272/500  gold no    pred no    ok   3401 ms  acc 0.761
+273/500  gold yes   pred yes   ok   3027 ms  acc 0.762
+274/500  gold no    pred yes   --   4064 ms  acc 0.759
+275/500  gold no    pred no    ok   2998 ms  acc 0.760
+276/500  gold no    pred yes   --   2295 ms  acc 0.757
+277/500  gold yes   pred yes   ok   2941 ms  acc 0.758
+278/500  gold no    pred no    ok   2031 ms  acc 0.759
+279/500  gold yes   pred no    --   3096 ms  acc 0.756
+280/500  gold yes   pred yes   ok   3837 ms  acc 0.757
+281/500  gold yes   pred yes   ok   2671 ms  acc 0.758
+282/500  gold yes   pred yes   ok   2369 ms  acc 0.759
+283/500  gold no    pred no    ok   3343 ms  acc 0.760
+284/500  gold no    pred no    ok   3808 ms  acc 0.761
+285/500  gold yes   pred yes   ok   3704 ms  acc 0.761
+286/500  gold maybe pred no    --   2394 ms  acc 0.759
+287/500  gold yes   pred yes   ok   1719 ms  acc 0.760
+288/500  gold no    pred no    ok   3110 ms  acc 0.760
+289/500  gold no    pred no    ok   1986 ms  acc 0.761
+290/500  gold no    pred yes   --   2730 ms  acc 0.759
+291/500  gold yes   pred yes   ok   1705 ms  acc 0.759
+292/500  gold no    pred no    ok   2964 ms  acc 0.760
+293/500  gold no    pred yes   --   3417 ms  acc 0.758
+294/500  gold yes   pred yes   ok   3266 ms  acc 0.759
+295/500  gold yes   pred yes   ok   2715 ms  acc 0.759
+296/500  gold yes   pred no    --   3579 ms  acc 0.757
+297/500  gold yes   pred yes   ok   2746 ms  acc 0.758
+298/500  gold no    pred yes   --   1672 ms  acc 0.755
+299/500  gold no    pred no    ok   3665 ms  acc 0.756
+300/500  gold yes   pred yes   ok   1944 ms  acc 0.757
+---- 300/500  acc 0.757  median e2e 3008 ms ----
+301/500  gold yes   pred yes   ok   3263 ms  acc 0.757
+302/500  gold yes   pred yes   ok   2688 ms  acc 0.758
+303/500  gold yes   pred yes   ok   3468 ms  acc 0.759
+304/500  gold no    pred no    ok   3147 ms  acc 0.760
+305/500  gold yes   pred yes   ok   3561 ms  acc 0.761
+306/500  gold no    pred no    ok   3686 ms  acc 0.761
+307/500  gold yes   pred yes   ok   2637 ms  acc 0.762
+308/500  gold no    pred no    ok   2344 ms  acc 0.763
+309/500  gold no    pred no    ok   1511 ms  acc 0.764
+310/500  gold maybe pred yes   --   2599 ms  acc 0.761
+311/500  gold no    pred no    ok   1770 ms  acc 0.762
+312/500  gold yes   pred no    --   3542 ms  acc 0.760
+313/500  gold yes   pred yes   ok   3291 ms  acc 0.760
+314/500  gold yes   pred yes   ok   3370 ms  acc 0.761
+315/500  gold yes   pred yes   ok   2810 ms  acc 0.762
+316/500  gold yes   pred yes   ok   2243 ms  acc 0.763
+317/500  gold yes   pred yes   ok   3174 ms  acc 0.763
+318/500  gold yes   pred yes   ok   2214 ms  acc 0.764
+319/500  gold yes   pred yes   ok   2526 ms  acc 0.765
+320/500  gold yes   pred yes   ok   3256 ms  acc 0.766
+321/500  gold no    pred no    ok   3126 ms  acc 0.766
+322/500  gold yes   pred yes   ok   2320 ms  acc 0.767
+323/500  gold no    pred no    ok   1954 ms  acc 0.768
+324/500  gold yes   pred yes   ok   2478 ms  acc 0.769
+325/500  gold no    pred no    ok   4176 ms  acc 0.769
+326/500  gold yes   pred no    --   2983 ms  acc 0.767
+327/500  gold yes   pred yes   ok   1479 ms  acc 0.768
+328/500  gold no    pred no    ok   3311 ms  acc 0.768
+329/500  gold no    pred yes   --   1842 ms  acc 0.766
+330/500  gold no    pred no    ok   2709 ms  acc 0.767
+331/500  gold no    pred no    ok   3324 ms  acc 0.767
+332/500  gold yes   pred no    --   2733 ms  acc 0.765
+333/500  gold yes   pred no    --   2521 ms  acc 0.763
+334/500  gold no    pred no    ok   3142 ms  acc 0.763
+335/500  gold no    pred no    ok   6146 ms  acc 0.764
+336/500  gold yes   pred yes   ok   3930 ms  acc 0.765
+337/500  gold yes   pred yes   ok   3561 ms  acc 0.766
+338/500  gold yes   pred yes   ok   1225 ms  acc 0.766
+339/500  gold yes   pred yes   ok   3485 ms  acc 0.767
+340/500  gold yes   pred yes   ok   3481 ms  acc 0.768
+341/500  gold yes   pred yes   ok   7187 ms  acc 0.768
+342/500  gold yes   pred yes   ok  13374 ms  acc 0.769
+343/500  gold yes   pred yes   ok  12883 ms  acc 0.770
+344/500  gold yes   pred yes   ok  14929 ms  acc 0.770
+345/500  gold no    pred no    ok  18861 ms  acc 0.771
+346/500  gold no    pred no    ok  10207 ms  acc 0.772
+347/500  gold yes   pred no    --   7875 ms  acc 0.769
+348/500  gold yes   pred yes   ok   4401 ms  acc 0.770
+349/500  gold yes   pred yes   ok   4864 ms  acc 0.771
+350/500  gold yes   pred yes   ok   5213 ms  acc 0.771
+---- 350/500  acc 0.771  median e2e 3044 ms ----
+351/500  gold yes   pred yes   ok   2730 ms  acc 0.772
+352/500  gold yes   pred yes   ok   2962 ms  acc 0.773
+353/500  gold maybe pred yes   --   3457 ms  acc 0.771
+354/500  gold yes   pred yes   ok   2776 ms  acc 0.771
+355/500  gold yes   pred no    --   2610 ms  acc 0.769
+356/500  gold yes   pred no    --   2532 ms  acc 0.767
+357/500  gold no    pred no    ok   3081 ms  acc 0.768
+358/500  gold no    pred no    ok   3087 ms  acc 0.768
+359/500  gold yes   pred yes   ok   2427 ms  acc 0.769
+360/500  gold yes   pred yes   ok   2520 ms  acc 0.769
+361/500  gold yes   pred yes   ok   3088 ms  acc 0.770
+362/500  gold yes   pred yes   ok   3248 ms  acc 0.771
+363/500  gold no    pred no    ok   2318 ms  acc 0.771
+364/500  gold maybe pred no    --   3067 ms  acc 0.769
+365/500  gold yes   pred yes   ok   1407 ms  acc 0.770
+366/500  gold yes   pred yes   ok   1984 ms  acc 0.770
+367/500  gold no    pred no    ok   2695 ms  acc 0.771
+368/500  gold no    pred no    ok   2070 ms  acc 0.772
+369/500  gold no    pred no    ok   2977 ms  acc 0.772
+370/500  gold yes   pred yes   ok   3112 ms  acc 0.773
+371/500  gold no    pred no    ok   3316 ms  acc 0.774
+372/500  gold no    pred no    ok   3256 ms  acc 0.774
+373/500  gold yes   pred yes   ok   2918 ms  acc 0.775
+374/500  gold no    pred no    ok   1578 ms  acc 0.775
+375/500  gold no    pred no    ok   3331 ms  acc 0.776
+376/500  gold no    pred no    ok   1972 ms  acc 0.777
+377/500  gold yes   pred no    --   3791 ms  acc 0.775
+378/500  gold maybe pred yes   --   3269 ms  acc 0.772
+379/500  gold yes   pred yes   ok   2257 ms  acc 0.773
+380/500  gold maybe pred no    --   2355 ms  acc 0.771
+381/500  gold yes   pred yes   ok   3546 ms  acc 0.772
+382/500  gold maybe pred maybe ok   3502 ms  acc 0.772
+383/500  gold maybe pred yes   --   3257 ms  acc 0.770
+384/500  gold maybe pred yes   --   1196 ms  acc 0.768
+385/500  gold yes   pred yes   ok   2882 ms  acc 0.769
+386/500  gold yes   pred no    --   5672 ms  acc 0.767
+387/500  gold maybe pred yes   --   2999 ms  acc 0.765
+388/500  gold maybe pred no    --   2882 ms  acc 0.763
+389/500  gold yes   pred yes   ok   4112 ms  acc 0.763
+390/500  gold yes   pred yes   ok   2244 ms  acc 0.764
+391/500  gold no    pred no    ok   3748 ms  acc 0.765
+392/500  gold yes   pred yes   ok   5256 ms  acc 0.765
+393/500  gold yes   pred yes   ok   8909 ms  acc 0.766
+394/500  gold yes   pred yes   ok   8262 ms  acc 0.766
+395/500  gold maybe pred no    --  14070 ms  acc 0.765
+396/500  gold yes   pred yes   ok   8469 ms  acc 0.765
+397/500  gold yes   pred yes   ok   6855 ms  acc 0.766
+398/500  gold no    pred no    ok   5423 ms  acc 0.766
+399/500  gold yes   pred yes   ok   4266 ms  acc 0.767
+400/500  gold yes   pred yes   ok   3049 ms  acc 0.767
+---- 400/500  acc 0.767  median e2e 3057 ms ----
+401/500  gold yes   pred yes   ok   3338 ms  acc 0.768
+402/500  gold yes   pred yes   ok   4690 ms  acc 0.769
+403/500  gold yes   pred yes   ok   3605 ms  acc 0.769
+404/500  gold no    pred no    ok   3349 ms  acc 0.770
+405/500  gold yes   pred yes   ok   3700 ms  acc 0.770
+406/500  gold maybe pred yes   --   3238 ms  acc 0.768
+407/500  gold maybe pred no    --   4387 ms  acc 0.767
+408/500  gold yes   pred yes   ok   3215 ms  acc 0.767
+409/500  gold yes   pred yes   ok   2545 ms  acc 0.768
+410/500  gold yes   pred yes   ok   3884 ms  acc 0.768
+411/500  gold yes   pred yes   ok   3180 ms  acc 0.769
+412/500  gold maybe pred yes   --   2368 ms  acc 0.767
+413/500  gold no    pred no    ok   1514 ms  acc 0.768
+414/500  gold no    pred no    ok   2463 ms  acc 0.768
+415/500  gold maybe pred yes   --   2745 ms  acc 0.766
+416/500  gold yes   pred yes   ok   3632 ms  acc 0.767
+417/500  gold yes   pred yes   ok   3839 ms  acc 0.767
+418/500  gold no    pred no    ok   3845 ms  acc 0.768
+419/500  gold yes   pred yes   ok   2909 ms  acc 0.768
+420/500  gold yes   pred yes   ok   2752 ms  acc 0.769
+421/500  gold yes   pred no    --   3082 ms  acc 0.767
+422/500  gold yes   pred no    --   3643 ms  acc 0.765
+423/500  gold yes   pred yes   ok   4232 ms  acc 0.766
+424/500  gold yes   pred no    --   3396 ms  acc 0.764
+425/500  gold yes   pred no    --   3974 ms  acc 0.762
+426/500  gold no    pred no    ok   3678 ms  acc 0.763
+427/500  gold yes   pred yes   ok   3184 ms  acc 0.763
+428/500  gold no    pred no    ok   3302 ms  acc 0.764
+429/500  gold yes   pred yes   ok   3517 ms  acc 0.765
+430/500  gold no    pred no    ok   3044 ms  acc 0.765
+431/500  gold yes   pred yes   ok   2273 ms  acc 0.766
+432/500  gold yes   pred yes   ok   3290 ms  acc 0.766
+433/500  gold yes   pred yes   ok   1873 ms  acc 0.767
+434/500  gold maybe pred yes   --   3764 ms  acc 0.765
+435/500  gold maybe pred yes   --   3567 ms  acc 0.763
+436/500  gold maybe pred no    --   3644 ms  acc 0.761
+437/500  gold yes   pred no    --   3220 ms  acc 0.760
+438/500  gold no    pred yes   --   2550 ms  acc 0.758
+439/500  gold yes   pred yes   ok   3044 ms  acc 0.759
+440/500  gold yes   pred yes   ok   2877 ms  acc 0.759
+441/500  gold yes   pred yes   ok   1500 ms  acc 0.760
+442/500  gold yes   pred yes   ok   3374 ms  acc 0.760
+443/500  gold yes   pred no    --   3719 ms  acc 0.758
+444/500  gold no    pred no    ok   1523 ms  acc 0.759
+445/500  gold maybe pred no    --   3291 ms  acc 0.757
+446/500  gold yes   pred yes   ok   2519 ms  acc 0.758
+447/500  gold no    pred no    ok   3182 ms  acc 0.758
+448/500  gold yes   pred no    --   2309 ms  acc 0.757
+449/500  gold yes   pred yes   ok   1705 ms  acc 0.757
+450/500  gold yes   pred yes   ok   3355 ms  acc 0.758
+---- 450/500  acc 0.758  median e2e 3086 ms ----
+451/500  gold yes   pred yes   ok   3279 ms  acc 0.758
+452/500  gold yes   pred yes   ok   2588 ms  acc 0.759
+453/500  gold no    pred no    ok   3169 ms  acc 0.759
+454/500  gold no    pred no    ok   3264 ms  acc 0.760
+455/500  gold yes   pred yes   ok   3496 ms  acc 0.760
+456/500  gold yes   pred yes   ok   3438 ms  acc 0.761
+457/500  gold yes   pred yes   ok   3038 ms  acc 0.761
+458/500  gold maybe pred no    --   1995 ms  acc 0.760
+459/500  gold no    pred no    ok   2641 ms  acc 0.760
+460/500  gold no    pred no    ok   2120 ms  acc 0.761
+461/500  gold no    pred no    ok   2834 ms  acc 0.761
+462/500  gold yes   pred yes   ok   2198 ms  acc 0.762
+463/500  gold yes   pred yes   ok   2223 ms  acc 0.762
+464/500  gold no    pred no    ok   3119 ms  acc 0.763
+465/500  gold yes   pred yes   ok   3392 ms  acc 0.763
+466/500  gold yes   pred yes   ok   2001 ms  acc 0.764
+467/500  gold no    pred no    ok   2735 ms  acc 0.764
+468/500  gold yes   pred yes   ok   3393 ms  acc 0.765
+469/500  gold no    pred yes   --   2441 ms  acc 0.763
+470/500  gold yes   pred no    --   1781 ms  acc 0.762
+471/500  gold yes   pred no    --   3252 ms  acc 0.760
+472/500  gold no    pred no    ok   2643 ms  acc 0.761
+473/500  gold no    pred yes   --   3235 ms  acc 0.759
+474/500  gold no    pred yes   --   2957 ms  acc 0.757
+475/500  gold no    pred no    ok   3339 ms  acc 0.758
+476/500  gold yes   pred no    --   2886 ms  acc 0.756
+477/500  gold yes   pred yes   ok   1833 ms  acc 0.757
+478/500  gold no    pred no    ok   1789 ms  acc 0.757
+479/500  gold yes   pred yes   ok   2047 ms  acc 0.758
+480/500  gold no    pred yes   --   2515 ms  acc 0.756
+481/500  gold no    pred no    ok   1179 ms  acc 0.757
+482/500  gold no    pred no    ok   2560 ms  acc 0.757
+483/500  gold no    pred no    ok   2469 ms  acc 0.758
+484/500  gold yes   pred yes   ok   3122 ms  acc 0.758
+485/500  gold yes   pred yes   ok   2373 ms  acc 0.759
+486/500  gold no    pred no    ok   1953 ms  acc 0.759
+487/500  gold no    pred no    ok   1765 ms  acc 0.760
+488/500  gold yes   pred yes   ok   2803 ms  acc 0.760
+489/500  gold yes   pred no    --   2730 ms  acc 0.759
+490/500  gold yes   pred no    --   1398 ms  acc 0.757
+491/500  gold yes   pred yes   ok   2277 ms  acc 0.758
+492/500  gold yes   pred yes   ok   3312 ms  acc 0.758
+493/500  gold yes   pred no    --   3374 ms  acc 0.757
+494/500  gold yes   pred yes   ok   2449 ms  acc 0.757
+495/500  gold no    pred no    ok   3196 ms  acc 0.758
+496/500  gold yes   pred no    --   2161 ms  acc 0.756
+497/500  gold no    pred no    ok   2060 ms  acc 0.757
+498/500  gold yes   pred yes   ok   1896 ms  acc 0.757
+499/500  gold yes   pred yes   ok   2886 ms  acc 0.758
+500/500  gold yes   pred yes   ok   3249 ms  acc 0.758
+---- 500/500  acc 0.758  median e2e 3046 ms ----
+{
+ "measured_on_device": true,
+ "device": {
+  "model": "SM-A356E",
+  "manufacturer": "samsung",
+  "soc": "s5e8835",
+  "android": "17",
+  "cpu_cores": 8,
+  "mem_total": "MemTotal:        7613760 kB",
+  "kernel": "5.15.197-android13-3-34492332",
+  "llama_cpp": "version: 1.1.1-dev (build 13254, commit 5e2a182d8)\nbuilt with Clang 21.1.8 for Android aarch64",
+  "model_file": "qwen35_08b_probe-Q8_0.gguf",
+  "quant": "qwen_Q8_0",
+  "model_size_mib": 774.2
+ },
+ "n_test": 500,
+ "accuracy": 75.8,
+ "accuracy_95ci": [
+  72.0,
+  79.6
+ ],
+ "no_label_in_topk": 0,
+ "same_answer_as_kaggle_pct": null,
+ "pred_counts": {
+  "yes": 281,
+  "no": 214,
+  "maybe": 5
+ },
+ "classification_latency": {
+  "e2e_ms": {
+   "n": 500,
+   "mean": 3558.02,
+   "std": 2548.56,
+   "p50": 3048.7,
+   "p95": 8909.1,
+   "min": 1063.1,
+   "max": 18860.6
+  },
+  "prompt_ms": {
+   "n": 500,
+   "mean": 3510.78,
+   "std": 2501.39,
+   "p50": 3026.05,
+   "p95": 8671.39,
+   "min": 1031.91,
+   "max": 18775.01
+  },
+  "prompt_tokens": {
+   "n": 500,
+   "mean": 338.3,
+   "std": 77.72,
+   "p50": 346,
+   "p95": 436,
+   "min": 112,
+   "max": 449
+  },
+  "prompt_tok_per_s": {
+   "n": 500,
+   "mean": 112.29,
+   "std": 27.88,
+   "p50": 119.41,
+   "p95": 140.63,
+   "min": 21.57,
+   "max": 158.72
+  }
+ },
+ "decision_plus_reason": {
+  "total_ms": {
+   "n": 100,
+   "mean": 8990.53,
+   "std": 3897.69,
+   "p50": 8197.5,
+   "p95": 12202.2,
+   "min": 4801.9,
+   "max": 30959.4
+  },
+  "reason_tokens": {
+   "n": 100,
+   "mean": 36.37,
+   "std": 5.96,
+   "p50": 36,
+   "p95": 47,
+   "min": 23,
+   "max": 52
+  },
+  "reason_tok_per_s": {
+   "n": 100,
+   "mean": 12.51,
+   "std": 2.15,
+   "p50": 12.98,
+   "p95": 14.68,
+   "min": 3.96,
+   "max": 15.25
+  },
+  "n_with_reason": 100,
+  "empty_reasons": 0,
+  "mean_words": 25.6,
+  "examples": [
+   {
+    "pmid": "10135926",
+    "pred": "no",
+    "reason": "Because the difference in appropriate endotracheal intubation between the two settings was not significant (chi 2 = 0.3; p>0.05), indicating that efficacy is not impaired"
+   },
+   {
+    "pmid": "10158597",
+    "pred": "yes",
+    "reason": "Because the discharge coordinator resulted in an improved discharge planning process, and there was a reduction in problems experienced by patients after discharge"
+   },
+   {
+    "pmid": "10173769",
+    "pred": "no",
+    "reason": "Because the Barthel index scores correlated with other outcome measures, such as the SF36 and Nottingham health profile, indicating that it may not be a complete measure of long-term quality of life"
+   },
+   {
+    "pmid": "10201555",
+    "pred": "yes",
+    "reason": "Because serum chloride levels below 100 mmol/l were associated with a 65% increased risk of total and cardiovascular mortality in men and a 116% increased risk in women"
+   },
+   {
+    "pmid": "10223070",
+    "pred": "maybe",
+    "reason": "Because only 4 articles presented original data, and the validity of the studies was weakened by recall bias and poor adjustment for confounding variables"
+   },
+   {
+    "pmid": "10331115",
+    "pred": "yes",
+    "reason": "Because amoxapine shows near saturation at doses of 100 mg/day and above, and its D2 occupancy never exceeds 80%, it fits the profile of an atypical antipsychotic"
+   },
+   {
+    "pmid": "10375486",
+    "pred": "no",
+    "reason": "Because there was no association between utilisation rates for CEA and district stroke mortality or admission rates for stroke, indicating that population need does not explain variations in CEA use"
+   },
+   {
+    "pmid": "10381996",
+    "pred": "no",
+    "reason": "Because only 39% of physicians had a sensitivity of 39% for predicting ACS, indicating that clinician assessment is not accurate enough"
+   },
+   {
+    "pmid": "10401824",
+    "pred": "yes",
+    "reason": "Because 22 patients (48%) had more than 1 cause of failure, indicating that laparoscopic reoperation is a viable option for patients with failed antireflux surgery"
+   },
+   {
+    "pmid": "10456814",
+    "pred": "no",
+    "reason": "Because desflurane did not change heart rate, cardiac index, mean pulmonary arterial pressure, stroke volume, end-diastolic and end-systolic cross-sectional areas, or fractional area of the left ventricle"
+   }
+  ]
+ },
+ "generation": {
+  "tokens_per_run": 64,
+  "runs": 30,
+  "gen_tok_per_s": {
+   "n": 30,
+   "mean": 11.05,
+   "std": 3.59,
+   "p50": 12.85,
+   "p95": 14.84,
+   "min": 3.16,
+   "max": 15.27
+  },
+  "gen_ms": {
+   "n": 30,
+   "mean": 6806.76,
+   "std": 3822.07,
+   "p50": 4892.96,
+   "p95": 16756.98,
+   "min": 4125.73,
+   "max": 19926.24
+  }
+ },
+ "server": {
+  "total_slots": 1,
+  "n_ctx": 1280
+ },
+ "llama_server_mem_mb": {
+  "after_load_idle": {
+   "VmHWM": 1665.1,
+   "VmRSS": 1657.6
+  },
+  "end_of_run": {
+   "VmHWM": 1665.1,
+   "VmRSS": 898.0
+  },
+  "rss_by_phase": {
+   "idle": {
+    "n": 359,
+    "mean": 670.37,
+    "std": 597.83,
+    "p50": 549.8,
+    "p95": 1651.6,
+    "min": 1.9,
+    "max": 1657.6
+   },
+   "classify": {
+    "n": 3787,
+    "mean": 916.34,
+    "std": 36.23,
+    "p50": 924.0,
+    "p95": 953.3,
+    "min": 619.6,
+    "max": 975.4
+   },
+   "generate": {
+    "n": 1526,
+    "mean": 922.17,
+    "std": 46.62,
+    "p50": 926.4,
+    "p95": 979.8,
+    "min": 812.6,
+    "max": 980.2
+   }
+  },
+  "note": "VmHWM = peak resident set. Must be measured with -np 1."
+ },
+ "battery_power_mw": {
+  "idle": {
+   "n": 21,
+   "mean": 1359.31,
+   "std": 963.81,
+   "p50": 1463.4,
+   "p95": 2595.8,
+   "min": 71.5,
+   "max": 3234.8
+  },
+  "classify": {
+   "n": 142,
+   "mean": 1703.67,
+   "std": 4201.33,
+   "p50": 886.3,
+   "p95": 2640.4,
+   "min": 41.8,
+   "max": 34236.0
+  },
+  "generate": {
+   "n": 48,
+   "mean": 2454.44,
+   "std": 5380.26,
+   "p50": 677.3,
+   "p95": 5828.5,
+   "min": 79.9,
+   "max": 26635.0
+  },
+  "source": "termux-battery-status",
+  "note": "Whole-phone draw (battery current x voltage), unplugged. null = not exposed."
+ },
+ "energy_per_query": {
+  "whole_phone_mJ_per_query": 5735.4,
+  "above_idle_mJ_per_query": 1159.3
+ },
+ "battery_drop": {
+  "start_pct": 36,
+  "end_pct": 37,
+  "drop_pct": -1,
+  "minutes": 19.5,
+  "plugged": "UNPLUGGED",
+  "note": "1% resolution; crude. Valid only if unplugged."
+ },
+ "temp_c": {
+  "idle_max": 34.9,
+  "load_max": 37.3,
+  "source": "termux-battery-status (battery, not SoC)"
+ },
+ "run_seconds": {
+  "classify": 770.9
+ },
+ "resumed": {
+  "items_from_earlier_session": 271,
+  "items_this_session": 229
+ },
+ "system_ram_used_mb_tegrastats": null,
+ "settings": {
+  "warmup": 5,
+  "temperature": 0,
+  "batch_size": 1,
+  "n_probs": 100,
+  "label_rule": "token id",
+  "label_token_ids": {
+   "yes": 9542,
+   "no": 874,
+   "maybe": 6970
+  },
+  "cache_prompt": false,
+  "abs_tok": 400,
+  "q_tok": 64,
+  "ctx": 1280,
+  "slots": 1,
+  "threads": "see llama-server -t"
+ }
+}
+
+saved -> phone_results_v3

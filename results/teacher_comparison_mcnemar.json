@@ -1,0 +1,12 @@
+{
+ "comparison": "LLaMA-3.1-8B vs Mistral-7B teacher, official PubMedQA test (n=500)",
+ "llama_only_correct": 22,
+ "mistral_only_correct": 11,
+ "p_exact_mcnemar": 0.0801,
+ "acc_diff_pp": 2.2,
+ "diff_95ci_pp_bootstrap": [
+  0.0,
+  4.6
+ ],
+ "prediction_agreement": 0.91
+}

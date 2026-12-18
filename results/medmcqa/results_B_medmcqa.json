@@ -1,0 +1,113 @@
+{
+ "chance": {
+  "acc": 25.0
+ },
+ "n_test": 122,
+ "n_train": 25000,
+ "dup_removed": 0,
+ "kb_docs": 10954,
+ "majority_letter": {
+  "n": 122,
+  "acc": 28.7,
+  "ci": [
+   21.3,
+   36.9
+  ],
+  "macro_f1": 0.111,
+  "pred_counts": {
+   "A": 122
+  },
+  "letter": "A"
+ },
+ "untuned_distilgpt2": {
+  "n": 122,
+  "acc": 28.7,
+  "ci": [
+   20.5,
+   36.9
+  ],
+  "macro_f1": 0.128,
+  "pred_counts": {
+   "A": 119,
+   "C": 1,
+   "D": 1,
+   "B": 1
+  }
+ },
+ "student": {
+  "n": 122,
+  "acc": 33.6,
+  "ci": [
+   25.4,
+   41.8
+  ],
+  "macro_f1": 0.314,
+  "pred_counts": {
+   "D": 32,
+   "A": 58,
+   "C": 19,
+   "B": 13
+  },
+  "loss_curve": [
+   {
+    "epoch": 1,
+    "train_loss": 2.1372,
+    "val_loss": 2.0434
+   },
+   {
+    "epoch": 2,
+    "train_loss": 2.0424,
+    "val_loss": 2.0231
+   },
+   {
+    "epoch": 3,
+    "train_loss": 2.003,
+    "val_loss": 2.0221
+   }
+  ]
+ },
+ "student+specialtyRAG": {
+  "n": 122,
+  "acc": 35.2,
+  "ci": [
+   27.0,
+   44.3
+  ],
+  "macro_f1": 0.305,
+  "pred_counts": {
+   "D": 30,
+   "A": 70,
+   "C": 12,
+   "B": 10
+  },
+  "loss_curve": [
+   {
+    "epoch": 1,
+    "train_loss": 2.1393,
+    "val_loss": 2.0417
+   },
+   {
+    "epoch": 2,
+    "train_loss": 2.0451,
+    "val_loss": 2.031
+   },
+   {
+    "epoch": 3,
+    "train_loss": 2.016,
+    "val_loss": 2.0366
+   }
+  ]
+ },
+ "llama_teacher_zero_shot": {
+  "n": 122,
+  "acc": 28.7,
+  "ci": [
+   21.3,
+   36.9
+  ],
+  "macro_f1": 0.111,
+  "pred_counts": {
+   "A": 122
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "test": {
+  "n": 500,
+  "accuracy": 77.0,
+  "acc_95ci": [
+   73.2,
+   80.6
+  ],
+  "macro_f1": 0.561,
+  "pred_counts": {
+   "no": 211,
+   "yes": 284,
+   "maybe": 5
+  }
+ },
+ "dev": {
+  "n": 50,
+  "accuracy": 76.0,
+  "acc_95ci": [
+   64.0,
+   88.0
+  ],
+  "macro_f1": 0.659,
+  "pred_counts": {
+   "no": 23,
+   "yes": 25,
+   "maybe": 2
+  }
+ },
+ "_provenance": "computed from test_predictions.json in this folder"
+}

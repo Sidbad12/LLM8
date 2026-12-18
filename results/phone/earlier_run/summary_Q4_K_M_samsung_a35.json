@@ -1,0 +1,31 @@
+{
+ "measured_on_device": true,
+ "device": {"model": "SM-A356E", "manufacturer": "samsung", "soc": "s5e8835", "android": "17", "cpu_cores": 8,
+  "mem_total": "MemTotal:        7613760 kB", "kernel": "5.15.197-android13-3-34492332",
+  "llama_cpp": "version: 0 (unknown)\nbuilt with Clang 21.0.0 for Android aarch64", "model_file": "student_norag-Q4_K_M.gguf",
+  "quant": "Q4_K_M", "model_size_mib": 59.9},
+ "n_test": 500, "accuracy": 66.2, "unparsed": 0, "pred_counts": {"yes": 322, "no": 178, "maybe": 0},
+ "classification_latency": {
+  "e2e_ms": {"n": 500, "mean": 814.27, "std": 298.23, "p50": 784.3, "p95": 1268.1, "min": 270.2, "max": 3087.5},
+  "prompt_ms": {"n": 500, "mean": 780.67, "std": 297.89, "p50": 748.59, "p95": 1245.69, "min": 239.98, "max": 3054.28},
+  "prompt_tokens": {"n": 500, "mean": 325.09, "std": 75.86, "p50": 328, "p95": 436, "min": 108, "max": 451},
+  "prompt_tok_per_s": {"n": 500, "mean": 438.21, "std": 76.84, "p50": 480.78, "p95": 494.78, "min": 96.64, "max": 503.3}},
+ "generation": {"tokens_per_run": 64, "runs": 30,
+  "gen_tok_per_s": {"n": 30, "mean": 65.36, "std": 38.11, "p50": 44.34, "p95": 123.14, "min": 19.14, "max": 131.56},
+  "gen_ms": {"n": 30, "mean": 1355.07, "std": 746.21, "p50": 1431.2, "p95": 2994.03, "min": 486.47, "max": 3344.39}},
+ "server": {"total_slots": 1, "n_ctx": 1024},
+ "llama_server_mem_mb": {"after_load_idle": {"VmHWM": 107.9, "VmRSS": 107.9}, "end_of_run": {"VmHWM": 2230.4, "VmRSS": 261.1},
+  "note": "VmHWM = peak resident set. Must be measured with -np 1."},
+ "battery_power_mw": {
+  "idle": {"n": 20, "mean": 2082.99, "std": 832.05, "p50": 1789.7, "p95": 3439.0, "min": 1235.1, "max": 3637.0},
+  "classify": {"n": 109, "mean": 3974.44, "std": 740.42, "p50": 3823.2, "p95": 5619.6, "min": 2165.3, "max": 6422.5},
+  "generate": {"n": 18, "mean": 3283.62, "std": 944.62, "p50": 3074.9, "p95": 4563.9, "min": 2048.7, "max": 5019.6},
+  "source": "termux-battery-status", "note": "Whole-phone draw (battery current x voltage), unplugged. null = not exposed."},
+ "energy_per_query": {"whole_phone_mJ_per_query": 3237.6, "above_idle_mJ_per_query": 1540.8},
+ "battery_drop": {"start_pct": 13, "end_pct": 10, "drop_pct": 3, "minutes": 9.2, "plugged": "UNPLUGGED", "note": "1% resolution; crude. Valid only if unplugged."},
+ "temp_c": {"idle_max": 36.8, "load_max": 37.5, "source": "termux-battery-status (battery, not SoC)"},
+ "run_seconds": {"classify": 407.3},
+ "settings": {"warmup": 5, "temperature": 0, "batch_size": 1, "n_probs": 20, "cache_prompt": false, "abs_tok": 400, "q_tok": 64,
+  "ctx": 1024, "slots": 1, "threads": "-t 4 (llama-server command line)"},
+ "_provenance": "Console output of edge/edge_bench.py (then named phone_bench.py), run 2026-12-07 on the authors' phone; transcribed verbatim. per_query.jsonl was not retained. Earlier run (default slots) gave the same accuracy, 66.2%."
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "A lightweight edge-deployable language model for offline biomedical question answering in resource-constrained settings"
+authors:
+  - family-names: Aeron
+    given-names: Parth
+  - family-names: Badjate
+    given-names: Siddharth
+  - family-names: Barhatte
+    given-names: Alka
+  - family-names: Jadhav
+    given-names: Savitri
+repository-code: "https://github.com/Sidbad12/LLM8"
+license: MIT
+# doi: add the Zenodo DOI after the release is made

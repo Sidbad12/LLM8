@@ -1,0 +1,8 @@
+*.gguf
+*.safetensors
+*.bin
+__pycache__/
+phone_bench_results/
+data/
+.env
+*token*

@@ -1,0 +1,19 @@
+{
+ "reasons": "base LLaMA-3.1-8B-Instruct, one sentence <=30 words from the abstract, explaining teacher decision (soft items) or gold (PQA-L train)",
+ "student_v2": "DistilGPT-2, KD first token + 0.5*CE + 1.0*LM loss on reason, 3 epochs, lr 5e-05, batch 16, seed 3407",
+ "baseline": "decision-only main student, same seed, same notebook",
+ "decision_metric": "first-token log-prob over yes/no/maybe, official 500",
+ "reason_generation": "decision = argmax over 3 labels, then greedy reason <= 48 tokens, stop at newline",
+ "reason_checks": [
+  "content-word grounding proxy",
+  "automatic LLaMA judge (supported yes/no)",
+  "50 random outputs for manual review"
+ ],
+ "gguf": [
+  "F16",
+  "Q8_0",
+  "Q4_K_M"
+ ],
+ "smoke": false,
+ "created_utc": "2026-12-07T11:17:49Z"
+}

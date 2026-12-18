@@ -1,0 +1,291 @@
+{
+ "measured_on_device": true,
+ "device": {
+  "model": "SM-A356E",
+  "manufacturer": "samsung",
+  "soc": "s5e8835",
+  "android": "17",
+  "cpu_cores": 8,
+  "mem_total": "MemTotal:        7613760 kB",
+  "kernel": "5.15.197-android13-3-34492332",
+  "llama_cpp": "version: 1.1.1-dev (build 13254, commit 5e2a182d8)\nbuilt with Clang 21.1.8 for Android aarch64",
+  "model_file": "qwen35_08b_probe-Q8_0.gguf",
+  "quant": "qwen_Q8_0",
+  "model_size_mib": 774.2
+ },
+ "n_test": 500,
+ "accuracy": 75.8,
+ "accuracy_95ci": [
+  72.0,
+  79.6
+ ],
+ "no_label_in_topk": 0,
+ "same_answer_as_kaggle_pct": null,
+ "pred_counts": {
+  "yes": 281,
+  "no": 214,
+  "maybe": 5
+ },
+ "classification_latency": {
+  "e2e_ms": {
+   "n": 500,
+   "mean": 3558.02,
+   "std": 2548.56,
+   "p50": 3048.7,
+   "p95": 8909.1,
+   "min": 1063.1,
+   "max": 18860.6
+  },
+  "prompt_ms": {
+   "n": 500,
+   "mean": 3510.78,
+   "std": 2501.39,
+   "p50": 3026.05,
+   "p95": 8671.39,
+   "min": 1031.91,
+   "max": 18775.01
+  },
+  "prompt_tokens": {
+   "n": 500,
+   "mean": 338.3,
+   "std": 77.72,
+   "p50": 346,
+   "p95": 436,
+   "min": 112,
+   "max": 449
+  },
+  "prompt_tok_per_s": {
+   "n": 500,
+   "mean": 112.29,
+   "std": 27.88,
+   "p50": 119.41,
+   "p95": 140.63,
+   "min": 21.57,
+   "max": 158.72
+  }
+ },
+ "decision_plus_reason": {
+  "total_ms": {
+   "n": 100,
+   "mean": 8990.53,
+   "std": 3897.69,
+   "p50": 8197.5,
+   "p95": 12202.2,
+   "min": 4801.9,
+   "max": 30959.4
+  },
+  "reason_tokens": {
+   "n": 100,
+   "mean": 36.37,
+   "std": 5.96,
+   "p50": 36,
+   "p95": 47,
+   "min": 23,
+   "max": 52
+  },
+  "reason_tok_per_s": {
+   "n": 100,
+   "mean": 12.51,
+   "std": 2.15,
+   "p50": 12.98,
+   "p95": 14.68,
+   "min": 3.96,
+   "max": 15.25
+  },
+  "n_with_reason": 100,
+  "empty_reasons": 0,
+  "mean_words": 25.6,
+  "examples": [
+   {
+    "pmid": "10135926",
+    "pred": "no",
+    "reason": "Because the difference in appropriate endotracheal intubation between the two settings was not significant (chi 2 = 0.3; p>0.05), indicating that efficacy is not impaired"
+   },
+   {
+    "pmid": "10158597",
+    "pred": "yes",
+    "reason": "Because the discharge coordinator resulted in an improved discharge planning process, and there was a reduction in problems experienced by patients after discharge"
+   },
+   {
+    "pmid": "10173769",
+    "pred": "no",
+    "reason": "Because the Barthel index scores correlated with other outcome measures, such as the SF36 and Nottingham health profile, indicating that it may not be a complete measure of long-term quality of life"
+   },
+   {
+    "pmid": "10201555",
+    "pred": "yes",
+    "reason": "Because serum chloride levels below 100 mmol/l were associated with a 65% increased risk of total and cardiovascular mortality in men and a 116% increased risk in women"
+   },
+   {
+    "pmid": "10223070",
+    "pred": "maybe",
+    "reason": "Because only 4 articles presented original data, and the validity of the studies was weakened by recall bias and poor adjustment for confounding variables"
+   },
+   {
+    "pmid": "10331115",
+    "pred": "yes",
+    "reason": "Because amoxapine shows near saturation at doses of 100 mg/day and above, and its D2 occupancy never exceeds 80%, it fits the profile of an atypical antipsychotic"
+   },
+   {
+    "pmid": "10375486",
+    "pred": "no",
+    "reason": "Because there was no association between utilisation rates for CEA and district stroke mortality or admission rates for stroke, indicating that population need does not explain variations in CEA use"
+   },
+   {
+    "pmid": "10381996",
+    "pred": "no",
+    "reason": "Because only 39% of physicians had a sensitivity of 39% for predicting ACS, indicating that clinician assessment is not accurate enough"
+   },
+   {
+    "pmid": "10401824",
+    "pred": "yes",
+    "reason": "Because 22 patients (48%) had more than 1 cause of failure, indicating that laparoscopic reoperation is a viable option for patients with failed antireflux surgery"
+   },
+   {
+    "pmid": "10456814",
+    "pred": "no",
+    "reason": "Because desflurane did not change heart rate, cardiac index, mean pulmonary arterial pressure, stroke volume, end-diastolic and end-systolic cross-sectional areas, or fractional area of the left ventricle"
+   }
+  ]
+ },
+ "generation": {
+  "tokens_per_run": 64,
+  "runs": 30,
+  "gen_tok_per_s": {
+   "n": 30,
+   "mean": 11.05,
+   "std": 3.59,
+   "p50": 12.85,
+   "p95": 14.84,
+   "min": 3.16,
+   "max": 15.27
+  },
+  "gen_ms": {
+   "n": 30,
+   "mean": 6806.76,
+   "std": 3822.07,
+   "p50": 4892.96,
+   "p95": 16756.98,
+   "min": 4125.73,
+   "max": 19926.24
+  }
+ },
+ "server": {
+  "total_slots": 1,
+  "n_ctx": 1280
+ },
+ "llama_server_mem_mb": {
+  "after_load_idle": {
+   "VmHWM": 1665.1,
+   "VmRSS": 1657.6
+  },
+  "end_of_run": {
+   "VmHWM": 1665.1,
+   "VmRSS": 898.0
+  },
+  "rss_by_phase": {
+   "idle": {
+    "n": 359,
+    "mean": 670.37,
+    "std": 597.83,
+    "p50": 549.8,
+    "p95": 1651.6,
+    "min": 1.9,
+    "max": 1657.6
+   },
+   "classify": {
+    "n": 3787,
+    "mean": 916.34,
+    "std": 36.23,
+    "p50": 924.0,
+    "p95": 953.3,
+    "min": 619.6,
+    "max": 975.4
+   },
+   "generate": {
+    "n": 1526,
+    "mean": 922.17,
+    "std": 46.62,
+    "p50": 926.4,
+    "p95": 979.8,
+    "min": 812.6,
+    "max": 980.2
+   }
+  },
+  "note": "VmHWM = peak resident set. Must be measured with -np 1."
+ },
+ "battery_power_mw": {
+  "idle": {
+   "n": 21,
+   "mean": 1359.31,
+   "std": 963.81,
+   "p50": 1463.4,
+   "p95": 2595.8,
+   "min": 71.5,
+   "max": 3234.8
+  },
+  "classify": {
+   "n": 142,
+   "mean": 1703.67,
+   "std": 4201.33,
+   "p50": 886.3,
+   "p95": 2640.4,
+   "min": 41.8,
+   "max": 34236.0
+  },
+  "generate": {
+   "n": 48,
+   "mean": 2454.44,
+   "std": 5380.26,
+   "p50": 677.3,
+   "p95": 5828.5,
+   "min": 79.9,
+   "max": 26635.0
+  },
+  "source": "termux-battery-status",
+  "note": "Whole-phone draw (battery current x voltage), unplugged. null = not exposed."
+ },
+ "energy_per_query": {
+  "whole_phone_mJ_per_query": 5735.4,
+  "above_idle_mJ_per_query": 1159.3
+ },
+ "battery_drop": {
+  "start_pct": 36,
+  "end_pct": 37,
+  "drop_pct": -1,
+  "minutes": 19.5,
+  "plugged": "UNPLUGGED",
+  "note": "1% resolution; crude. Valid only if unplugged."
+ },
+ "temp_c": {
+  "idle_max": 34.9,
+  "load_max": 37.3,
+  "source": "termux-battery-status (battery, not SoC)"
+ },
+ "run_seconds": {
+  "classify": 770.9
+ },
+ "resumed": {
+  "items_from_earlier_session": 271,
+  "items_this_session": 229
+ },
+ "system_ram_used_mb_tegrastats": null,
+ "settings": {
+  "warmup": 5,
+  "temperature": 0,
+  "batch_size": 1,
+  "n_probs": 100,
+  "label_rule": "token id",
+  "label_token_ids": {
+   "yes": 9542,
+   "no": 874,
+   "maybe": 6970
+  },
+  "cache_prompt": false,
+  "abs_tok": 400,
+  "q_tok": 64,
+  "ctx": 1280,
+  "slots": 1,
+  "threads": "see llama-server -t"
+ }
+}

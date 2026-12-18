@@ -1,0 +1,36 @@
+{
+ "SMOKE": false,
+ "MODEL_KEY": "llama",
+ "HF_REPO": "SIDBAD/medllm-teacher-llama",
+ "SEED": 3407,
+ "MAX_LEN": 1024,
+ "N_PQAA_PER_CLASS": 1500,
+ "PQAL_TRAIN_REPEAT": 4,
+ "N_O1": 1000,
+ "N_DISTILL": 10000,
+ "LORA_R": 16,
+ "LORA_ALPHA": 32,
+ "LR": 0.0002,
+ "EPOCHS": 1,
+ "BATCH": 2,
+ "GRAD_ACC": 8,
+ "OUT": "/kaggle/working",
+ "RAW": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/data/",
+ "INSTR": "Answer the biomedical research question using the abstract. Reply with yes, no, or maybe, followed by a one-sentence justification.",
+ "base": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
+ "train_size": 5800,
+ "train_mix": {
+  "pqa_artificial": 3000,
+  "pqa_l_train": 1800,
+  "medical_o1": 1000
+ },
+ "excluded": [
+  "MedReason (298 test overlaps)",
+  "PQA-L test (500)",
+  "PQA-L dev (50, eval only)"
+ ],
+ "train_minutes": 107.7,
+ "distill_minutes": 88.0,
+ "torch": "2.11.0+cu130",
+ "trainable_params": 41943040
+}

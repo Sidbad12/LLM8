@@ -1,0 +1,180 @@
+{
+ "measured_on_device": true,
+ "device": {
+  "model": "SM-A356E",
+  "manufacturer": "samsung",
+  "soc": "s5e8835",
+  "android": "17",
+  "cpu_cores": 8,
+  "mem_total": "MemTotal:        7613760 kB",
+  "kernel": "5.15.197-android13-3-34492332",
+  "llama_cpp": "version: 0 (unknown)\nbuilt with Clang 21.0.0 for Android aarch64",
+  "model_file": "qwen35_08b_probe-Q8_0.gguf",
+  "quant": "diag_q8",
+  "model_size_mib": 774.2
+ },
+ "n_test": 20,
+ "accuracy": 85.0,
+ "accuracy_95ci": [
+  70.0,
+  100.0
+ ],
+ "no_label_in_topk": 0,
+ "same_answer_as_kaggle_pct": null,
+ "pred_counts": {
+  "yes": 8,
+  "no": 11,
+  "maybe": 1
+ },
+ "classification_latency": {
+  "e2e_ms": {
+   "n": 20,
+   "mean": 2692.97,
+   "std": 937.61,
+   "p50": 2367.3,
+   "p95": 3822.7,
+   "min": 1518.3,
+   "max": 5155.8
+  },
+  "prompt_ms": {
+   "n": 20,
+   "mean": 2647.86,
+   "std": 927.33,
+   "p50": 2329.14,
+   "p95": 3765.61,
+   "min": 1483.45,
+   "max": 5053.78
+  },
+  "prompt_tokens": {
+   "n": 20,
+   "mean": 328.05,
+   "std": 80.84,
+   "p50": 324,
+   "p95": 435,
+   "min": 202,
+   "max": 437
+  },
+  "prompt_tok_per_s": {
+   "n": 20,
+   "mean": 128.63,
+   "std": 19.87,
+   "p50": 130.4,
+   "p95": 159.14,
+   "min": 76.58,
+   "max": 164.29
+  }
+ },
+ "decision_plus_reason": null,
+ "generation": {
+  "tokens_per_run": 64,
+  "runs": 0,
+  "gen_tok_per_s": null,
+  "gen_ms": null
+ },
+ "server": {
+  "total_slots": 1,
+  "n_ctx": 1280
+ },
+ "llama_server_mem_mb": {
+  "after_load_idle": {
+   "VmHWM": 1664.7,
+   "VmRSS": 1664.7
+  },
+  "end_of_run": {
+   "VmHWM": 2164.8,
+   "VmRSS": 2092.8
+  },
+  "rss_by_phase": {
+   "idle": {
+    "n": 56,
+    "mean": 1782.05,
+    "std": 70.47,
+    "p50": 1794.6,
+    "p95": 1881.5,
+    "min": 1664.7,
+    "max": 1881.5
+   },
+   "classify": {
+    "n": 268,
+    "mean": 1937.77,
+    "std": 102.82,
+    "p50": 1898.4,
+    "p95": 2136.7,
+    "min": 1782.8,
+    "max": 2160.9
+   },
+   "generate": null
+  },
+  "note": "VmHWM = peak resident set. Must be measured with -np 1."
+ },
+ "battery_power_mw": {
+  "idle": {
+   "n": 2,
+   "mean": 6744.25,
+   "std": 1966.53,
+   "p50": 5353.7,
+   "p95": 8134.8,
+   "min": 5353.7,
+   "max": 8134.8
+  },
+  "classify": {
+   "n": 11,
+   "mean": 4031.88,
+   "std": 1715.32,
+   "p50": 3815.5,
+   "p95": 8093.8,
+   "min": 1584.5,
+   "max": 8093.8
+  },
+  "generate": {
+   "n": 1,
+   "mean": 5917.2,
+   "std": 0.0,
+   "p50": 5917.2,
+   "p95": 5917.2,
+   "min": 5917.2,
+   "max": 5917.2
+  },
+  "source": "termux-battery-status",
+  "note": "Whole-phone draw (battery current x voltage), unplugged. null = not exposed."
+ },
+ "energy_per_query": {
+  "whole_phone_mJ_per_query": 10862.9,
+  "above_idle_mJ_per_query": -7307.8
+ },
+ "battery_drop": {
+  "start_pct": 24,
+  "end_pct": 24,
+  "drop_pct": 0,
+  "minutes": 1.1,
+  "plugged": "PLUGGED_AC",
+  "note": "1% resolution; crude. Valid only if unplugged."
+ },
+ "temp_c": {
+  "idle_max": 29.4,
+  "load_max": 30.3,
+  "source": "termux-battery-status (battery, not SoC)"
+ },
+ "run_seconds": {
+  "classify": 53.9
+ },
+ "system_ram_used_mb_tegrastats": null,
+ "settings": {
+  "warmup": 5,
+  "temperature": 0,
+  "batch_size": 1,
+  "n_probs": 100,
+  "label_rule": "token id",
+  "label_token_ids": {
+   "yes": 9542,
+   "no": 874,
+   "maybe": 6970
+  },
+  "cache_prompt": false,
+  "abs_tok": 400,
+  "q_tok": 64,
+  "ctx": 1280,
+  "slots": 1,
+  "threads": "see llama-server -t"
+ }
+}

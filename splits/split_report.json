@@ -1,0 +1,38 @@
+{
+  "pqal_total": 1000,
+  "train": {
+    "n": 450,
+    "labels": {
+      "maybe": 46,
+      "yes": 253,
+      "no": 151
+    }
+  },
+  "dev": {
+    "n": 50,
+    "labels": {
+      "maybe": 9,
+      "yes": 23,
+      "no": 18
+    }
+  },
+  "test": {
+    "n": 500,
+    "labels": {
+      "yes": 276,
+      "maybe": 55,
+      "no": 169
+    }
+  },
+  "test_cardio": {
+    "n": 85,
+    "labels": {
+      "yes": 52,
+      "no": 27,
+      "maybe": 6
+    },
+    "mesh_regex": "cardi|heart|coronary|myocard|arrhythm|atrial|ventric|hypertens|aort|vascular|stroke|atheroscl|angina|valv"
+  },
+  "seed": 0,
+  "note": "test = official PubMedQA test_ground_truth.json; pairwise disjoint (asserted)"
+}

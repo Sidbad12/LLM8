@@ -1,0 +1,182 @@
+{
+ "baseline_decision_only": {
+  "test": {
+   "n": 500,
+   "acc": 64.8,
+   "ci": [
+    60.6,
+    68.8
+   ],
+   "macro_f1": 0.45,
+   "pred_counts": {
+    "no": 218,
+    "yes": 282
+   }
+  },
+  "dev": {
+   "n": 50,
+   "acc": 54.0,
+   "ci": [
+    40.0,
+    68.0
+   ],
+   "macro_f1": 0.395,
+   "pred_counts": {
+    "yes": 26,
+    "no": 24
+   }
+  }
+ },
+ "v2_decision_plus_reason": {
+  "test": {
+   "n": 500,
+   "acc": 65.0,
+   "ci": [
+    61.0,
+    69.2
+   ],
+   "macro_f1": 0.453,
+   "pred_counts": {
+    "no": 220,
+    "yes": 280
+   }
+  },
+  "dev": {
+   "n": 50,
+   "acc": 56.0,
+   "ci": [
+    42.0,
+    70.0
+   ],
+   "macro_f1": 0.409,
+   "pred_counts": {
+    "yes": 28,
+    "no": 22
+   }
+  },
+  "cardio": {
+   "n": 85,
+   "acc": 69.4,
+   "ci": [
+    58.8,
+    78.8
+   ],
+   "macro_f1": 0.47,
+   "pred_counts": {
+    "no": 35,
+    "yes": 50
+   }
+  }
+ },
+ "mcnemar_v2_vs_baseline": {
+  "only_v2_correct": 23,
+  "only_baseline_correct": 22,
+  "p_exact": 1.0
+ },
+ "majority_baseline": 55.2,
+ "reasons": {
+  "n": 500,
+  "empty": 0,
+  "mean_words": 25.7,
+  "grounding_mean": 0.892,
+  "grounding_p25": 0.825,
+  "note": "grounding = share of the reason's content words that appear in the abstract (proxy, not a hallucination rate)",
+  "teacher_reason_grounding_mean": 0.878,
+  "judge_supported_pct": 44.4,
+  "judge_supported_when_correct_pct": 56.0,
+  "judge_supported_when_wrong_pct": 22.9,
+  "judge_note": "automatic estimate by base LLaMA-3.1-8B-Instruct (same family as the teacher); not a human evaluation"
+ },
+ "gguf": {
+  "llama_cpp_commit": "309dc34",
+  "F16": {
+   "n": 500,
+   "acc": 65.2,
+   "ci": [
+    61.2,
+    69.4
+   ],
+   "macro_f1": 0.455,
+   "pred_counts": {
+    "no": 222,
+    "yes": 278
+   },
+   "size_MiB": 159.5,
+   "agreement_with_hf_fp32_pct": 99.6,
+   "kaggle_cpu_decision_ms": {
+    "mean": 228.4,
+    "p50": 227.8
+   }
+  },
+  "Q8_0": {
+   "n": 500,
+   "acc": 65.8,
+   "ci": [
+    61.8,
+    69.8
+   ],
+   "macro_f1": 0.456,
+   "pred_counts": {
+    "no": 202,
+    "yes": 298
+   },
+   "size_MiB": 87.1,
+   "agreement_with_hf_fp32_pct": 96.4,
+   "kaggle_cpu_decision_ms": {
+    "mean": 298.0,
+    "p50": 296.7
+   }
+  },
+  "Q4_K_M": {
+   "n": 500,
+   "acc": 66.4,
+   "ci": [
+    62.2,
+    70.4
+   ],
+   "macro_f1": 0.459,
+   "pred_counts": {
+    "no": 181,
+    "yes": 319
+   },
+   "size_MiB": 59.9,
+   "agreement_with_hf_fp32_pct": 88.6,
+   "kaggle_cpu_decision_ms": {
+    "mean": 179.5,
+    "p50": 180.3
+   },
+   "kaggle_cpu_decision_plus_reason_ms": {
+    "mean": 531.0,
+    "p50": 538.9
+   },
+   "reason_examples": [
+    {
+     "pmid": "10135926",
+     "decision": "no",
+     "reason": "Because all intubations performed in the control setting were placed correctly in the trachea, indicating no impairment in the helicopter environment"
+    },
+    {
+     "pmid": "10158597",
+     "decision": "yes",
+     "reason": "Because there was no evidence that the discharge coordinator resulted in a more timely or effective provision of community services after discharge, or that the appropriateness or efficiency of bed use was improved"
+    },
+    {
+     "pmid": "10173769",
+     "decision": "no",
+     "reason": "Because the Barthel index alone an adequate measure of outcome is not sufficient for long-term outcomes, and the hospital and anxiety scale depression component the coefficient was r = -0"
+    },
+    {
+     "pmid": "10201555",
+     "decision": "yes",
+     "reason": "Because the adjusted risk ratio for CVD death for subjects with a serum chloride level<or =100 mmol/l compared with those with levels above that limit was 1.65"
+    },
+    {
+     "pmid": "10223070",
+     "decision": "yes",
+     "reason": "Because the study found that the appendix was not a risk factor for tubal infertility and ectopic pregnancy, and the appendix was not a risk factor for tubal infertility and ectopic pregnancy"
+    }
+   ]
+  }
+ },
+ "note": "Latency = Kaggle x86 CPU, 4 threads. Not an edge device."
+}

@@ -1,0 +1,275 @@
+{
+ "plan": {
+  "hypotheses": {
+   "H1": "cardio_N > general_N on cardio-only test subset",
+   "H2": "onco_N > general_N on onco-only test subset"
+  },
+  "test": "paired exact McNemar (two-sided) + bootstrap 95% CI of accuracy difference (2000 resamples)",
+  "students": [
+   "general_N",
+   "cardio_N",
+   "onco_N",
+   "cardio_N+domainRAG",
+   "onco_N+domainRAG"
+  ],
+  "N_PER_DOMAIN": 4000,
+  "recipe": {
+   "epochs": 3,
+   "batch": 16,
+   "lr": 5e-05,
+   "ce_full_w": 0.5
+  },
+  "domain_regex": {
+   "cardio": "cardi|heart|coronary|myocard|arrhythm|atrial|ventric|hypertens|aort|vascular|stroke|atheroscl|angina|valv",
+   "onco": "neoplas|cancer|tumor|tumour|carcinom|oncolog|lymphoma|leukemi|leukaemi|melanoma|sarcoma|metasta|adenoma|glioma"
+  },
+  "subset_rule": "MeSH match on one domain only; items matching both domains excluded from both subsets",
+  "report_all": true,
+  "created_utc": "2026-12-07T03:38:02Z"
+ },
+ "table": {
+  "general_N": {
+   "full_500": {
+    "n": 500,
+    "acc": 61.8,
+    "ci": [
+     57.6,
+     65.8
+    ],
+    "macro_f1": 0.434
+   },
+   "cardio_subset": {
+    "n": 80,
+    "acc": 68.8,
+    "ci": [
+     58.8,
+     78.8
+    ],
+    "macro_f1": 0.467
+   },
+   "onco_subset": {
+    "n": 93,
+    "acc": 59.1,
+    "ci": [
+     49.5,
+     68.8
+    ],
+    "macro_f1": 0.419
+   }
+  },
+  "cardio_N": {
+   "full_500": {
+    "n": 500,
+    "acc": 63.4,
+    "ci": [
+     59.2,
+     67.6
+    ],
+    "macro_f1": 0.445
+   },
+   "cardio_subset": {
+    "n": 80,
+    "acc": 67.5,
+    "ci": [
+     57.5,
+     77.5
+    ],
+    "macro_f1": 0.458
+   },
+   "onco_subset": {
+    "n": 93,
+    "acc": 57.0,
+    "ci": [
+     47.3,
+     67.7
+    ],
+    "macro_f1": 0.404
+   }
+  },
+  "onco_N": {
+   "full_500": {
+    "n": 500,
+    "acc": 63.2,
+    "ci": [
+     59.0,
+     67.2
+    ],
+    "macro_f1": 0.442
+   },
+   "cardio_subset": {
+    "n": 80,
+    "acc": 70.0,
+    "ci": [
+     60.0,
+     80.0
+    ],
+    "macro_f1": 0.47
+   },
+   "onco_subset": {
+    "n": 93,
+    "acc": 58.1,
+    "ci": [
+     48.4,
+     67.7
+    ],
+    "macro_f1": 0.41
+   }
+  },
+  "cardio_N+domainRAG": {
+   "full_500": {
+    "n": 500,
+    "acc": 60.0,
+    "ci": [
+     55.8,
+     64.6
+    ],
+    "macro_f1": 0.421
+   },
+   "cardio_subset": {
+    "n": 80,
+    "acc": 65.0,
+    "ci": [
+     55.0,
+     75.0
+    ],
+    "macro_f1": 0.438
+   },
+   "onco_subset": {
+    "n": 93,
+    "acc": 57.0,
+    "ci": [
+     47.3,
+     66.7
+    ],
+    "macro_f1": 0.404
+   }
+  },
+  "onco_N+domainRAG": {
+   "full_500": {
+    "n": 500,
+    "acc": 62.2,
+    "ci": [
+     58.0,
+     66.2
+    ],
+    "macro_f1": 0.436
+   },
+   "cardio_subset": {
+    "n": 80,
+    "acc": 70.0,
+    "ci": [
+     60.0,
+     80.0
+    ],
+    "macro_f1": 0.473
+   },
+   "onco_subset": {
+    "n": 93,
+    "acc": 57.0,
+    "ci": [
+     46.2,
+     66.7
+    ],
+    "macro_f1": 0.401
+   }
+  },
+  "general_10k+PQA-L (main student)": {
+   "full_500": {
+    "n": 500,
+    "acc": 65.6,
+    "ci": [
+     61.4,
+     69.8
+    ],
+    "macro_f1": 0.457
+   },
+   "cardio_subset": {
+    "n": 80,
+    "acc": 73.8,
+    "ci": [
+     63.7,
+     83.8
+    ],
+    "macro_f1": 0.497
+   },
+   "onco_subset": {
+    "n": 93,
+    "acc": 61.3,
+    "ci": [
+     50.5,
+     71.0
+    ],
+    "macro_f1": 0.431
+   }
+  }
+ },
+ "primary": {
+  "H1_cardio": {
+   "specialist_only_correct": 3,
+   "general_only_correct": 4,
+   "p_exact_mcnemar": 1.0,
+   "acc_diff_pp": -1.2,
+   "diff_95ci_pp": [
+    -7.5,
+    5.0
+   ]
+  },
+  "H2_onco": {
+   "specialist_only_correct": 7,
+   "general_only_correct": 8,
+   "p_exact_mcnemar": 1.0,
+   "acc_diff_pp": -1.1,
+   "diff_95ci_pp": [
+    -9.7,
+    7.5
+   ]
+  }
+ },
+ "secondary": {
+  "cardio_specialist_on_onco": {
+   "specialist_only_correct": 4,
+   "general_only_correct": 6,
+   "p_exact_mcnemar": 0.7539,
+   "acc_diff_pp": -2.2,
+   "diff_95ci_pp": [
+    -9.7,
+    5.4
+   ]
+  },
+  "onco_specialist_on_cardio": {
+   "specialist_only_correct": 5,
+   "general_only_correct": 4,
+   "p_exact_mcnemar": 1.0,
+   "acc_diff_pp": 1.2,
+   "diff_95ci_pp": [
+    -6.2,
+    8.8
+   ]
+  },
+  "cardio_domainRAG_vs_cardio": {
+   "specialist_only_correct": 2,
+   "general_only_correct": 4,
+   "p_exact_mcnemar": 0.6875,
+   "acc_diff_pp": -2.5,
+   "diff_95ci_pp": [
+    -8.8,
+    3.8
+   ]
+  },
+  "onco_domainRAG_vs_onco": {
+   "specialist_only_correct": 2,
+   "general_only_correct": 3,
+   "p_exact_mcnemar": 1.0,
+   "acc_diff_pp": -1.1,
+   "diff_95ci_pp": [
+    -5.4,
+    3.2
+   ]
+  }
+ },
+ "pool_sizes": {
+  "cardio": 4000,
+  "onco": 4000,
+  "general": 4000
+ }
+}

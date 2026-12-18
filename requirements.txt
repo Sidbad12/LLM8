@@ -1,0 +1,11 @@
+# Notebooks 02-10 ran on Kaggle (T4 GPU); each installs what it needs in its first cell.
+torch==2.11.*
+transformers==5.17.*
+peft
+trl
+unsloth
+datasets
+scikit-learn
+scipy
+numpy
+# Phone benchmark (edge/*.py): Python standard library only, plus llama.cpp's llama-server.
