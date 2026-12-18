@@ -1,8 +1,11 @@
-# LLM8: offline biomedical question answering on a phone
+# LLM8
 
 Code, notebooks and result files for the MethodsX article *A lightweight edge-deployable language
 model for offline biomedical question answering in resource-constrained settings*
-(Aeron, Badjate, Barhatte, Jadhav; manuscript MEX-D-26-02684).
+(Parth Aeron, Siddharth Badjate, Alka Barhatte, Savitri Jadhav; manuscript MEX-D-26-02684).
+
+*Earlier prototype:* a Flask web demo of an earlier version is in
+[LLM8-NANOAi](https://github.com/Sidbad12/LLM8-NANOAi). It is not the code behind the results here.
 
 A teacher model (Llama-3.1-8B, fine-tuned on PubMedQA-style questions) labels 10,000 unlabelled
 questions. Small student models (Qwen3.5-0.8B, Llama-3.2-1B, DistilGPT-2) learn from those labels
@@ -70,6 +73,3 @@ is listed as failed, not as a result.
 ## Licence and citation
 
 MIT (see `LICENSE`). Please cite the article; `CITATION.cff` has the metadata.
-
-*Earlier prototype:* a Flask web demo of an earlier version is in
-[LLM8-NANOAi](https://github.com/Sidbad12/LLM8-NANOAi). It is not the code behind the results here.
